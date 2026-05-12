@@ -1,0 +1,5 @@
+{
+  "workflow.triggered": {"workflow_id": "string", "organization_id": "string"},
+  "lead.qualified": {"lead_id": "string", "score": "number"},
+  "appointment.booked": {"appointment_id": "string", "start_time": "iso8601"}
+}

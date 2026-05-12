@@ -1,0 +1,6 @@
+{
+  "conversations": [{"id": "conv_1", "channel": "web", "intent": "support"}],
+  "leads": [{"id": "lead_1", "score": 82, "status": "qualified"}],
+  "workflows": [{"id": "wf_1", "trigger": "lead.qualified", "action": "crm.sync"}],
+  "documents": [{"id": "doc_1", "title": "Pricing FAQ"}]
+}

@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic
+pydantic
+pydantic-settings
+asyncpg
+redis
+langchain
+openai
+chromadb
+pytest
+httpx

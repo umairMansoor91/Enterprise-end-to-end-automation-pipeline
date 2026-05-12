@@ -1,0 +1,7 @@
+flowchart LR
+  Inbound-->Router-->SupportAgent
+  Router-->LeadAgent
+  Router-->SchedulingAgent
+  SupportAgent-->RAG
+  LeadAgent-->CRM
+  SchedulingAgent-->Calendar
