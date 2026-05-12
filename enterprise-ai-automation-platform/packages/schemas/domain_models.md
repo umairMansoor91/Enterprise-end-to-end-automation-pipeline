@@ -1,0 +1,11 @@
+# Domain Schemas
+- users
+- organizations
+- conversations
+- leads
+- workflows
+- crm_contacts
+- appointments
+- documents
+- embeddings_metadata
+- notifications

@@ -1,0 +1,8 @@
+flowchart TD
+  User-->Web-->API
+  API-->Agents
+  API-->RAG
+  API-->CRM
+  API-->Automation
+  API-->DB[(Postgres)]
+  RAG-->Chroma[(ChromaDB)]
